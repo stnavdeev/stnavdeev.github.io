@@ -195,7 +195,9 @@ Disagreement among researchers is a central and productive feature of scientific
     </li>
   </ul>
 
-  <h3 style="margin-top: 15px; margin-bottom: 5px; color: #b80057; font-weight: normal;">Care in the Last 1000 Days of Life</h3>
+<h3 style="margin-top:15px; margin-bottom: 5px; font-weight: normal;">
+    <a href="https://stnavdeev.github.io/Laatste_1000_dagen.pdf">Care in the Last 1000 Days of Life</a>
+  </h3>
   <ul style="padding-left: 20px; margin-top: 5px; margin-bottom: 0; font-size: 14px;">
     <li>
       Abstract: <a href="#" id="toggleAbstractPolicy2" onclick="toggleVisibility('abstractPolicy2','toggleAbstractPolicy2'); return false;" style="text-decoration: underline; color: black; margin-left: 0;">Show</a>
