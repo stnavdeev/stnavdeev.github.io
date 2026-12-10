@@ -35,8 +35,7 @@ author_profile: true
   <a href="https://www.folia.nl/en/wetenschap/170295/how-dutch-students-are-influenced-by-their-international-peers" style="color: black;">Folia</a>,
   <a href="https://www.nationaleonderwijsgids.nl/hbo/nederlandse-studenten-zijn-ruimdenkender-als-ze-samen-studeren-met-buitenlandse-studenten/" style="color: black;">Nationale Onderwijsgids</a>,
   <a href="https://dutchreview.com/news/international-students-benefit-dutch-students-higher-education-study/" style="color: black;">DutchReview</a>,
-  <a href="https://www.linkedin.com/posts/university-of-amsterdam_uva-sciencesunday-internationals-activity-7428679455939858433-ORro?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADq5LVcBwfrsSuqBcISFYr5ftJDVaUZ75Uk" style="color: black;">Science Sunday</a>,
-  <a href="https://www.eaie.org/resource/next-generation-research-on-internationalisation-part-1.html" style="color: black;">EAIE Podcast</a>,
+  <a href="https://www.linkedin.com/posts/university-of-amsterdam_uva-sciencesunday-internationals-activity-7428679455939858433-ORro?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADq5LVcBwfrsSuqBcISFYr5ftJDVaUZ75Uk" style="color: black;">Science Sunday</a>, <a href="https://www.uva.nl/en/news/2026/meet-the-changemaker-stanislav-avdeev" style="color: black;">University of Amsterdam</a>, <a href="https://www.eaie.org/resource/next-generation-research-on-internationalisation-part-1.html" style="color: black;">EAIE Podcast</a>,
   <a href="https://www.eaie.org/resource/research-snapshot-university-as-a-melting-pot.html" style="color: black;">EAIE Research Snapshot</a>,
   <a href="https://www.thepolicyscientist.com/post/does-exposure-to-international-students-shape-the-long-term-outcomes-of-students" style="color: black;">The Policy Scientist</a>,
   <a href="https://rochesterbeacon.com/2026/10/13/how-do-university-melting-pots-affect-native-students/" style="color: black;">Rochester Beacon</a>
