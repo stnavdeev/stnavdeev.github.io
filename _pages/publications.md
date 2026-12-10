@@ -211,6 +211,10 @@ Disagreement among researchers is a central and productive feature of scientific
   Policy impact: 
     Provided the empirical analysis for the <a href="https://stnavdeev.github.io/Advies_laatste_1000_dagen.pdf" style="color: black;">national policy advisory report</a> on end-of-life care by the Dutch Council for Public Health and Society (RVS) 
 </li>
+<li>
+  Media coverage:
+  <a href="https://www.nrc.nl/nieuws/2026/12/09/zijn-medische-behandelingen-aan-het-eind-van-het-leven-nog-zinvol-dat-gesprek-moet-eerder-en-ook-vaker-gevoerd-worden-a4943426" style="color: black;">NRC</a>
+</li>
   </ul>
 
   <h3 style="margin-top: 15px; margin-bottom: 5px; color: #b80057; font-weight: normal;">Understanding HIV Care in the Netherlands: A Pragmatic Cost Perspective</h3>
