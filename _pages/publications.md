@@ -223,15 +223,22 @@ Disagreement among researchers is a central and productive feature of scientific
   Policy impact: 
     Provided the empirical analysis for the <a href="https://stnavdeev.github.io/Advies_laatste_1000_dagen.pdf" style="color: black;">national policy advisory report</a> on end-of-life care by the Dutch Council for Public Health and Society (RVS) 
 </li>
+
 <li>
   Media coverage:
   <a href="https://www.nrc.nl/nieuws/2026/12/09/zijn-medische-behandelingen-aan-het-eind-van-het-leven-nog-zinvol-dat-gesprek-moet-eerder-en-ook-vaker-gevoerd-worden-a4943426" style="color: black;">NRC</a>,
-  <a href="https://fd.nl/economie/1622003/advies-zorg-durf-in-de-laatste-1000-dagen-van-het-leven-vaker-niet-te-behandelen" style="color: black;">Het Financieele Dagblad</a>,
   <a href="https://www.rtl.nl/nieuws/binnenland/artikel/5669813/advies-behandelingen-laatste-levensfase-niet-altijd-het-beste" style="color: black;">RTL Nieuws</a>,
+  <a href="https://www.trouw.nl/gezondheid/geen-operatie-of-medicatie-maar-waakzaam-wachten-voor-patienten-in-de-laatste-levensfase-is-dat-zo-n-slechte-strategie-nog-niet~b7911296/" style="color: black;">Trouw</a>,
+  <a href="https://fd.nl/economie/1622003/advies-zorg-durf-in-de-laatste-1000-dagen-van-het-leven-vaker-niet-te-behandelen" style="color: black;">Het Financieele Dagblad</a>,
   <a href="https://wnl.tv/2026/12/10/jet-bussemaker-wil-andere-kijk-op-zorg-tijdens-laatste-levensfase-zuinig-zijn-met-medicatie-en-operaties" style="color: black;">Goedemorgen Nederland (NPO 1)</a>,
-  <a href="https://www.rd.nl/a/advies-behandelingen-in-laatste-levensfase-niet-altijd-het-beste" style="color: black;">Reformatorisch Dagblad</a>,
+  <a href="https://www.rd.nl/artikel/medische-ingreep-bij-iemand-die-niet-lang-meer-te-leven-heeft-adviesorgaan-pleit-voor-terughoudendheid" style="color: black;">Reformatorisch Dagblad</a>,
+  <a href="https://www.rd.nl/a/advies-behandelingen-in-laatste-levensfase-niet-altijd-het-beste" style="color: black;">Reformatorisch Dagblad (ANP)</a>,
   <a href="https://www.zorgvisie.nl/rvs-wil-af-van-de-behandelreflex-in-laatste-1000-levensdagen/" style="color: black;">Zorgvisie</a>,
-  <a href="https://www.skipr.nl/nieuws/rvs-behandelingen-in-laatste-levensfase-niet-altijd-het-beste/" style="color: black;">Skipr</a>
+  <a href="https://www.skipr.nl/nieuws/rvs-behandelingen-in-laatste-levensfase-niet-altijd-het-beste/" style="color: black;">Skipr</a>,
+  <a href="https://nltimes.nl/2026/12/10/watchful-waiting-preferable-surgery-heavy-drugs-end-life-report" style="color: black;">NL Times</a>,
+  <a href="https://nieuws.nl/gezond/advies-behandelingen-in-laatste-levensfase-niet-altijd-het-beste-P6P1mK" style="color: black;">Nieuws.nl</a>,
+  <a href="https://www.welingelichtekringen.nl/samenleving/advies-behandelingen-in-laatste-levensfase-niet-altijd-het-beste" style="color: black;">Welingelichte Kringen</a>,
+  <a href="https://seniorenjournaal.nl/zorg/wat-is-de-beste-zorg-in-de-laatste-duizend-dagen/" style="color: black;">Seniorenjournaal</a>
 </li>
   </ul>
 
