@@ -213,7 +213,9 @@ Disagreement among researchers is a central and productive feature of scientific
 </li>
 <li>
   Media coverage:
-  <a href="https://www.nrc.nl/nieuws/2026/12/09/zijn-medische-behandelingen-aan-het-eind-van-het-leven-nog-zinvol-dat-gesprek-moet-eerder-en-ook-vaker-gevoerd-worden-a4943426" style="color: black;">NRC</a>
+  <a href="https://www.nrc.nl/nieuws/2026/12/09/zijn-medische-behandelingen-aan-het-eind-van-het-leven-nog-zinvol-dat-gesprek-moet-eerder-en-ook-vaker-gevoerd-worden-a4943426" style="color: black;">NRC</a>,
+  <a href="https://fd.nl/economie/1622003/advies-zorg-durf-in-de-laatste-1000-dagen-van-het-leven-vaker-niet-te-behandelen" style="color: black;">Het Financieele Dagblad</a>,
+  <a href="https://wnl.tv/2026/12/10/jet-bussemaker-wil-andere-kijk-op-zorg-tijdens-laatste-levensfase-zuinig-zijn-met-medicatie-en-operaties" style="color: black;">Goedemorgen Nederland (NPO 1)</a>
 </li>
   </ul>
 
