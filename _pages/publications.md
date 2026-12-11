@@ -231,7 +231,6 @@ Disagreement among researchers is a central and productive feature of scientific
   <a href="https://fd.nl/economie/1622003/advies-zorg-durf-in-de-laatste-1000-dagen-van-het-leven-vaker-niet-te-behandelen" style="color: black;">Het Financieele Dagblad</a>,
   <a href="https://wnl.tv/2026/12/10/jet-bussemaker-wil-andere-kijk-op-zorg-tijdens-laatste-levensfase-zuinig-zijn-met-medicatie-en-operaties" style="color: black;">Goedemorgen Nederland (NPO 1)</a>,
   <a href="https://www.rd.nl/artikel/medische-ingreep-bij-iemand-die-niet-lang-meer-te-leven-heeft-adviesorgaan-pleit-voor-terughoudendheid" style="color: black;">Reformatorisch Dagblad</a>,
-  <a href="https://www.rd.nl/a/advies-behandelingen-in-laatste-levensfase-niet-altijd-het-beste" style="color: black;">Reformatorisch Dagblad (ANP)</a>,
   <a href="https://www.zorgvisie.nl/rvs-wil-af-van-de-behandelreflex-in-laatste-1000-levensdagen/" style="color: black;">Zorgvisie</a>,
   <a href="https://www.skipr.nl/nieuws/rvs-behandelingen-in-laatste-levensfase-niet-altijd-het-beste/" style="color: black;">Skipr</a>,
   <a href="https://nltimes.nl/2026/12/10/watchful-waiting-preferable-surgery-heavy-drugs-end-life-report" style="color: black;">NL Times</a>,
@@ -300,7 +299,6 @@ Disagreement among researchers is a central and productive feature of scientific
   Media coverage:
   <a href="https://caribischnetwerk.ntr.nl/2026/12/02/wereldaidsdag-ashley-duits-we-moeten-risicogroepen-beter-bereiken/" style="color: black;">NTR</a>,
   <a href="https://www.mednet.nl/nieuws/aantal-nieuwe-hiv-diagnoses-in-nederland-stijgt-verder/" style="color: black;">MedNet</a>,
-  <a href="https://www.hiv-monitoring.nl/nl/nieuws/pers-en-nieuwsberichten/persbericht-2026" style="color: black;">Stichting hiv monitoring (Press release)</a>,
   <a href="https://www.stadskliniek.nl/hiv-diagnoses-stijgen-wanneer-testen/" style="color: black;">StadsKliniek</a>
 </li>
   </ul>
