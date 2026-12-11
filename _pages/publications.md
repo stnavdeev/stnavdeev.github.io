@@ -152,7 +152,7 @@ Disagreement among researchers is a central and productive feature of scientific
       <a href="https://open.spotify.com/episode/1a9kFm20GTLZJo5cKRCv6Q?si=j0ksDIU8RXqqJQVnpWJUdA" style="color: black;">Spotify</a>, <a href="https://podcasts.apple.com/nl/podcast/papers-to-podcast/id1811001985?i=1000705162318" style="color: black;">Apple</a>
     </li>
       <li>
-        Media coverage: <a href="https://iq-media.ru/archive/471163755.html" style="color: black;">IQ.hse</a>, <a href="https://www.dk.ru/all/news/237151438" style="color: black;">Business Quarter (DK)</a>
+        Media coverage: <a href="https://iq-media.ru/archive/471163755.html" style="color: black;">IQ.hse</a>, <a href="https://www.dk.ru/all/news/237151438" style="color: black;">Business Quarter</a>
       </li>
     </ul>
   </div>
