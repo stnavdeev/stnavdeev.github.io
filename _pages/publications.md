@@ -296,6 +296,13 @@ Disagreement among researchers is a central and productive feature of scientific
   <a href="https://nl.linkedin.com/in/michiel-heidenrijk-8a0503a1" style="color: black;">Michiel Heidenrijk</a>, and
   <a href="https://www.amsterdamumc.org/en/research/researchers/marc-van-der-valk" style="color: black;">Marc van der Valk</a>
 </li>
+      <li>
+  Media coverage:
+  <a href="https://caribischnetwerk.ntr.nl/2026/12/02/wereldaidsdag-ashley-duits-we-moeten-risicogroepen-beter-bereiken/" style="color: black;">NTR</a>,
+  <a href="https://www.mednet.nl/nieuws/aantal-nieuwe-hiv-diagnoses-in-nederland-stijgt-verder/" style="color: black;">MedNet</a>,
+  <a href="https://www.hiv-monitoring.nl/nl/nieuws/pers-en-nieuwsberichten/persbericht-2026" style="color: black;">Stichting hiv monitoring (Press release)</a>,
+  <a href="https://www.stadskliniek.nl/hiv-diagnoses-stijgen-wanneer-testen/" style="color: black;">StadsKliniek</a>
+</li>
   </ul>
 
 </div>
