@@ -67,10 +67,11 @@ Disagreement among researchers is a central and productive feature of scientific
       Podcast:
       <a href="https://open.spotify.com/episode/5tS6VTmnsSRYI1R5P5tfQx?si=iBqxLnQ6QIGT9Bn8lZhs1g" style="color: black;">Spotify</a>, <a href="https://podcasts.apple.com/nl/podcast/papers-to-podcast/id1811001985?i=1000705162382" style="color: black;">Apple</a>
     </li>
-    <li>
+   <li>
   Media coverage:
   <a href="https://blogs.worldbank.org/en/impactevaluations/same-data--same-research-design--different-results" style="color: black;">World Bank</a>,
-  <a href="https://causalinf.substack.com/p/many-analyst-designs-data-preparation" style="color: black;">Scott’s Mixtape Substack</a>
+  <a href="https://causalinf.substack.com/p/many-analyst-designs-data-preparation" style="color: black;">Scott’s Mixtape Substack</a>,
+  <a href="https://klementoninvesting.substack.com/p/what-happens-when-you-ask-146-economists" style="color: black;">Klement on Investing</a>
 </li>
     </ul>
   </div>
@@ -152,8 +153,11 @@ Disagreement among researchers is a central and productive feature of scientific
       <a href="https://open.spotify.com/episode/1a9kFm20GTLZJo5cKRCv6Q?si=j0ksDIU8RXqqJQVnpWJUdA" style="color: black;">Spotify</a>, <a href="https://podcasts.apple.com/nl/podcast/papers-to-podcast/id1811001985?i=1000705162318" style="color: black;">Apple</a>
     </li>
       <li>
-        Media coverage: <a href="https://iq-media.ru/archive/471163755.html" style="color: black;">IQ.hse</a>, <a href="https://www.dk.ru/all/news/237151438" style="color: black;">Business Quarter</a>
-      </li>
+  Media coverage:
+  <a href="https://guru.nes.ru/actual/diplomnaya-premiya-za-chto-platyat-rabotodateli.html" style="color: black;">GURU (New Economic School)</a>,
+  <a href="https://iq-media.ru/archive/471163755.html" style="color: black;">IQ.hse</a>,
+  <a href="https://www.dk.ru/all/news/237151438" style="color: black;">Business Quarter</a>
+</li>
     </ul>
   </div>
 
@@ -229,9 +233,12 @@ Disagreement among researchers is a central and productive feature of scientific
   <a href="https://www.rtl.nl/nieuws/binnenland/artikel/5669813/advies-behandelingen-laatste-levensfase-niet-altijd-het-beste" style="color: black;">RTL Nieuws</a>,
   <a href="https://www.trouw.nl/gezondheid/geen-operatie-of-medicatie-maar-waakzaam-wachten-voor-patienten-in-de-laatste-levensfase-is-dat-zo-n-slechte-strategie-nog-niet~b7911296/" style="color: black;">Trouw</a>,
   <a href="https://fd.nl/economie/1622003/advies-zorg-durf-in-de-laatste-1000-dagen-van-het-leven-vaker-niet-te-behandelen" style="color: black;">Het Financieele Dagblad</a>,
+    <a href="https://podcasts.apple.com/nl/podcast/de-eu-komt-met-nieuwe-handelswapens-in-de-strijd-tegen-china/id1599086196?i=1000806694801" style="color: black;">FD Dagkoers</a>,
   <a href="https://wnl.tv/2026/12/10/jet-bussemaker-wil-andere-kijk-op-zorg-tijdens-laatste-levensfase-zuinig-zijn-met-medicatie-en-operaties" style="color: black;">NPO 1</a>,
+    <a href="https://www.nporadio1.nl/fragmenten/spraakmakers/01a297b3-8b71-7370-8029-bd190cecf845/2026-12-21-hoeveel-zorg-is-in-de-laatste-levensfase-nog-nodig" style="color: black;">NPO Radio 1</a>,
   <a href="https://www.rd.nl/artikel/medische-ingreep-bij-iemand-die-niet-lang-meer-te-leven-heeft-adviesorgaan-pleit-voor-terughoudendheid" style="color: black;">Reformatorisch Dagblad</a>,
   <a href="https://www.zorgvisie.nl/rvs-wil-af-van-de-behandelreflex-in-laatste-1000-levensdagen/" style="color: black;">Zorgvisie</a>,
+    <a href="https://carend.nl/artikelen/nieuws/zorg-in-de-laatste-1000-levensdagen-minder-kosten-maar-nog-altijd-veel-medische-interventies-vlak-voor-overlijden" style="color: black;">Carend</a>,
   <a href="https://www.skipr.nl/nieuws/rvs-behandelingen-in-laatste-levensfase-niet-altijd-het-beste/" style="color: black;">Skipr</a>,
   <a href="https://nltimes.nl/2026/12/10/watchful-waiting-preferable-surgery-heavy-drugs-end-life-report" style="color: black;">NL Times</a>,
   <a href="https://nieuws.nl/gezond/advies-behandelingen-in-laatste-levensfase-niet-altijd-het-beste-P6P1mK" style="color: black;">Nieuws.nl</a>,
