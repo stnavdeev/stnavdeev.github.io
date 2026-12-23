@@ -154,7 +154,7 @@ Disagreement among researchers is a central and productive feature of scientific
     </li>
       <li>
   Media coverage:
-  <a href="https://guru.nes.ru/actual/diplomnaya-premiya-za-chto-platyat-rabotodateli.html" style="color: black;">GURU (New Economic School)</a>,
+  <a href="https://guru.nes.ru/actual/diplomnaya-premiya-za-chto-platyat-rabotodateli.html" style="color: black;">GURU by New Economic School</a>,
   <a href="https://iq-media.ru/archive/471163755.html" style="color: black;">IQ.hse</a>,
   <a href="https://www.dk.ru/all/news/237151438" style="color: black;">Business Quarter</a>
 </li>
