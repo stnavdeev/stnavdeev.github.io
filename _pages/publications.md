@@ -130,6 +130,7 @@ Disagreement among researchers is a central and productive feature of scientific
   <a href="https://www.dk.ru/all/news/237151438" style="color: black;">Business Quarter</a>
 </li>
     </ul>        
+      </div>
         <h3 style="margin-top:15px; margin-bottom: 5px; font-weight: normal;">
            <a href="https://stnavdeev.github.io/Spillovers.pdf">Spillovers in Fields of Study: Siblings, Cousins, and Neighbors</a>
   </h3>
@@ -160,8 +161,6 @@ Disagreement among researchers is a central and productive feature of scientific
     </li>
   </ul>
   </div>
-
-
   <h3 style="margin-top:15px; margin-bottom: 5px; font-weight: normal;">
 <a href="https://www.stnavdeev.com/Avdeev_Collaboration.pdf">International Collaboration in Higher Education Research: A Gravity Model Approach</a>
   </h3>
