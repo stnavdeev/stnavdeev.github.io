@@ -160,7 +160,6 @@ Disagreement among researchers is a central and productive feature of scientific
       <a href="https://ase.uva.nl/content/news/2024/09/spillover-effects-when-choosing-a-field-of-study.html" style="color: black;">ASE</a>
     </li>
   </ul>
-  </div>
   <h3 style="margin-top:15px; margin-bottom: 5px; font-weight: normal;">
 <a href="https://www.stnavdeev.com/Avdeev_Collaboration.pdf">International Collaboration in Higher Education Research: A Gravity Model Approach</a>
   </h3>
@@ -192,6 +191,7 @@ Disagreement among researchers is a central and productive feature of scientific
     Grant: <a href="https://ase.uva.nl" style="color: black;">Research Grant</a>, Principal Investigator, Amsterdam School of Economics
   </li>
 </ul>
+</div>
 </div>
 
 
